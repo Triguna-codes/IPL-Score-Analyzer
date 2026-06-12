@@ -1,0 +1,238 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #2d3748;
+    padding: 20px;
+    margin: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+h1 {
+    text-align: center;
+    color: #1a365d;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #2c5282;
+    margin-top: 0;
+}
+
+.subtitle {
+    text-align: center;
+    color: #4a5568;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #f7fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #4a5568;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4299e1;
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.2);
+}
+
+.array-container {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.over-box {
+    background: #4299e1;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-align: center;
+    min-width: 45px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.over-box span {
+    display: block;
+    font-size: 0.7rem;
+    opacity: 0.9;
+    margin-bottom: 2px;
+}
+
+button {
+    background: #2b6cb0;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #2c5282;
+}
+
+.results-box {
+    background: #fff;
+    border: 1px solid #cbd5e0;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 20px;
+}
+
+.insight-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.insight-card {
+    padding: 15px;
+    border-radius: 8px;
+    border-top: 4px solid;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.insight-card h3 {
+    margin-top: 0;
+    color: #2d3748;
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+.insight-card p {
+    margin: 10px 0;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.peak {
+    background: #f0fff4;
+    border-top-color: #38a169;
+    color: #276749;
+}
+
+.tactical {
+    background: #ebf8ff;
+    border-top-color: #3182ce;
+    color: #2b6cb0;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin: 15px 0;
+}
+
+/* --- Welcome Overlay Screen Styles --- */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(16, 45, 87, 0.92); /* Deep translucent navy blue*/
+    backdrop-filter: blur(8px); /* Premium frosted blur effect */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* Keeps it on top of the dashboard */
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.overlay-content {
+    text-align: center;
+    color: white;
+    max-width: 500px;
+    padding: 20px;
+}
+
+.cricket-icon {
+    font-size: 4rem;
+    margin-bottom: 15px;
+    animation: bounce 2s infinite;
+}
+
+.overlay-content h1 {
+    color: #fff;
+    font-size: 2.6rem;
+    margin-bottom: 12px;
+}
+
+.overlay-content p {
+    color: #cbd5e0;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.start-btn {
+    background: #3182ce;
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    font-size: 1.2rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 4px 14px rgba(66, 153, 225, 0.4);
+    transition: transform 0.2s, background 0.2s;
+}
+
+.start-btn:hover {
+    background: #2b6cb0;
+    transform: scale(1.05);
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.overlay.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* Responsive grid tweak for smaller screens */
+@media (max-width: 650px) {
+    .insight-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+
+

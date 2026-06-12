@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Score Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="welcomeScreen" class="overlay">
+        <div class="overlay-content">
+            <div class="cricket-icon">🏏</div>
+            <h1>IPL Score Analyzer</h1>
+            <p>Analyze peak acceleration phases, middle-over stability, and death-over scoring trends instantly.</p>
+            <button class="start-btn" onclick="launchDashboard()">Get Started</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>🏏 IPL Score Analyzer</h1>
+        <p class="subtitle">Official Assignment Dashboard</p>
+
+        <div class="card">
+            <h3>Match Input Settings</h3>
+            <div class="input-group">
+                <label for="runsInput"><strong>Enter Runs Per Over (comma-separated):</strong></label>
+                <input type="text" id="runsInput" value="10, 8, 3, 18, 2, 6, 8, 7, 13, 17, 12, 9, 14, 8, 11, 19, 15, 22, 11, 18">
+            </div>
+            <div class="controls" style="margin-top: 15px;">
+                <button onclick="runCoachAnalysis()">Run Assignment Analysis</button>
+            </div>
+        </div>
+
+        <div class="card" id="scoreboardCard" style="display: none;">
+            <h3>Live Match Scoreboard</h3>
+            <div class="array-container" id="scoreboard"></div>
+        </div>
+
+        <div class="results-box" id="reportSection" style="display: none;">
+            <h2>📊 Full Performance Metrics</h2>
+            <hr>
+            
+            <div class="insight-grid">
+                <div class="insight-card peak">
+                    <h3>🚀 Consecutive Phase Acceleration</h3>
+                    <p id="best3OverText">Max of 3 consecutive elements: --</p>
+                    <p id="best4OverText">Max of 4 consecutive elements: --</p>
+                    <p id="worst4OverText" style="color: #c53030;">Min of 4 consecutive elements: --</p>
+                </div>
+
+                <div class="insight-card tactical">
+                    <h3>🎯 Fixed Match Segment Analysis</h3>
+                    <p id="middleOversText">Middle Overs (7-15) Sum: --</p>
+                    <p id="deathOversText">Death Overs (16-20) Sum: --</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
